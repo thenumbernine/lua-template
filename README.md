@@ -1,9 +1,9 @@
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
 This is the template function that was in my LuaJIT-driven HydroCL project.
 I liked it so much I put it in its own project, so other projects could use it.
 
-Here's an example of how it works.  Similar to PHP.  
+Here's an example of how it works.  Similar to PHP.
 
 The <? ?>'s wrap executed code and the <?= ?> wrap automatically printed code.
 
